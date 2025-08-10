@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <!-- Motor Housing -->
+  <rect x="100" y="50" width="200" height="200" fill="#e2e8f0" stroke="#2563eb" stroke-width="4" rx="10"/>
+  
+  <!-- Rotor -->
+  <circle cx="200" cy="150" r="60" fill="#2563eb" stroke="#1e40af" stroke-width="4"/>
+  
+  <!-- Magnets -->
+  <rect x="180" y="100" width="40" height="20" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+  <rect x="180" y="180" width="40" height="20" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+  <rect x="150" y="140" width="20" height="40" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+  <rect x="230" y="140" width="20" height="40" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+  
+  <!-- Stator Windings -->
+  <path d="M100,150 Q150,50 200,150 Q250,250 300,150" fill="none" stroke="#059669" stroke-width="4"/>
+  <path d="M100,130 Q150,30 200,130 Q250,230 300,130" fill="none" stroke="#059669" stroke-width="4"/>
+  <path d="M100,170 Q150,70 200,170 Q250,270 300,170" fill="none" stroke="#059669" stroke-width="4"/>
+  
+  <!-- Arrows for Rotation -->
+  <path d="M200,70 L210,80 L190,80 Z" fill="#1e40af"/>
+  <path d="M200,230 L210,220 L190,220 Z" fill="#1e40af"/>
+</svg>
